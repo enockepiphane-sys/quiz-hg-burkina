@@ -1,35 +1,37 @@
 {
   "name": "Quiz HG Burkina",
   "short_name": "Quiz HG",
+  "description": "334 questions d'Histoire-Géographie pour les élèves de Terminale A & D au Burkina Faso.",
+  "id": "com.epiphane.quizhgterminale",
   "start_url": "/quiz-hg-burkina/",
+  "scope": "/quiz-hg-burkina/",
   "display": "standalone",
-  "background_color": "#ffffff",
-  "theme_color": "#1a7a3c",
+  "orientation": "portrait",
+  "lang": "fr",
+  "dir": "ltr",
+  "background_color": "#99cc00",
+  "theme_color": "#99cc00",
+  "categories": ["education"],
   "icons": [
     {
-      "src": "icon-512.png",
+      "src": "icon-512[1].png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ],
   "screenshots": [
     {
-      "src": "/quiz-hg-burkina/screenshots/IMG_20260613_134105_002[1].png",
-      "sizes": "720x1280",
+      "src": "screenshots/screenshot1.png",
+      "sizes": "1280x720",
       "type": "image/png",
-      "label": "Accueil"
+      "form_factor": "wide"
     },
     {
-      "src": "/quiz-hg-burkina/screenshots/Screenshot_20260613-133954[1].png",
+      "src": "screenshots/screenshot1-mobile.png",
       "sizes": "720x1280",
       "type": "image/png",
-      "label": "Mode de jeu"
-    },
-    {
-      "src": "/quiz-hg-burkina/screenshots/Screenshot_20260613-133959[1].png",
-      "sizes": "720x1280",
-      "type": "image/png",
-      "label": "Leçons"
+      "form_factor": "narrow"
     }
   ]
 }
