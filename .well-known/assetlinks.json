@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.epiphane.quizhgterminale",
+    "sha256_cert_fingerprints": ["8B:12:44:24:EE:33:65:1F:83:09:A3:65:D2:D0:17:D4:1A:C1:2F:C0:D0:90:2A:74:21:D9"]
+  }
+}]
